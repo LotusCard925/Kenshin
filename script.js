@@ -272,7 +272,7 @@ FN:Kenshin Hirokawa
 N:Hirokawa;Kenshin;;;
 EMAIL:hirokawa.kenshin913@gmail.com
 TEL:08020920913
-URL:https://www.instagram.com/k_913.h/
+URL:https://kenshin-hirokawa.vercel.app/
 NOTE:東京 → 2025年1月からアメリカユタ州🇺🇸`;
 
         // プロフィール画像がある場合のみ追加
