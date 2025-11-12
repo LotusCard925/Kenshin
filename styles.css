@@ -183,6 +183,17 @@ body {
     letter-spacing: -1px;
 }
 
+.profile-name-jp {
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFD700;
+    text-align: center;
+    text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+    margin-top: 8px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
 .title {
     font-size: 18px;
     font-weight: 500;
@@ -568,6 +579,14 @@ body {
         text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
     }
     
+    .profile-name-jp {
+        font-size: 18px;
+        font-weight: 600;
+        color: #FFD700;
+        text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+        margin-top: 6px;
+    }
+    
     .title {
         font-size: 16px;
         color: rgba(255, 255, 255, 0.7);
@@ -666,6 +685,14 @@ body {
         text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
     }
     
+    .profile-name-jp {
+        font-size: 20px;
+        font-weight: 600;
+        color: #FFD700;
+        text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+        margin-top: 6px;
+    }
+    
     .title {
         font-size: 18px;
         color: rgba(255, 255, 255, 0.7);
@@ -730,6 +757,14 @@ body {
         font-weight: 800;
         color: #FFD700;
         text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+    }
+    
+    .profile-name-jp {
+        font-size: 22px;
+        font-weight: 600;
+        color: #FFD700;
+        text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+        margin-top: 8px;
     }
     
     .title {
@@ -815,6 +850,14 @@ body {
         font-weight: 800;
         color: #FFD700;
         text-shadow: 0 3px 6px rgba(255, 215, 0, 0.4);
+    }
+    
+    .profile-name-jp {
+        font-size: 26px;
+        font-weight: 600;
+        color: #FFD700;
+        text-shadow: 0 2px 4px rgba(255, 215, 0, 0.4);
+        margin-top: 10px;
     }
     
     .title {
